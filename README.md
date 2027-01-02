@@ -26,7 +26,7 @@ Projenin amacı HTML5, CSS, responsive tasarım ve Bootstrap kullanarak kullanı
 | `blog.html` | Blog yazılarının listelendiği sayfa. |
 | `iletisim.html` | İletişim bilgileri ve demo iletişim formu. |
 | `blog/degerlendirmeyazisi.html` | Değerlendirme yazısı. |
-| `blog/hayatakisiyazisi.html` | Yaşam ve ilgi alanları üzerine yazı. |
+| `blog/hayatakisyazisi.html` | Yaşam ve ilgi alanları üzerine yazı. |
 | `blog/teoriyazisi.html` | Web tasarımı ve öğrenme süreci üzerine yazı. |
 
 ## Kullanılan Teknolojiler
