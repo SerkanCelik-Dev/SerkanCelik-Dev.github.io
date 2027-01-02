@@ -14,8 +14,8 @@ Projenin amacı HTML5, CSS, responsive tasarım ve Bootstrap kullanarak kullanı
 
 ## Site ve Depo Bağlantıları
 
-- **Canlı Site:** [https://serkancelik-dev.github.io/]
-- **GitHub Deposu:** [https://github.com/serkancelik-dev/serkancelik-dev.github.io]
+- **Canlı Site:** https://serkancelik-dev.github.io/
+- **GitHub Deposu:** https://github.com/serkancelik-dev/serkancelik-dev.github.io
 
 ## Sayfalar
 
@@ -26,8 +26,8 @@ Projenin amacı HTML5, CSS, responsive tasarım ve Bootstrap kullanarak kullanı
 | `blog.html` | Blog yazılarının listelendiği sayfa. |
 | `iletisim.html` | İletişim bilgileri ve demo iletişim formu. |
 | `blog/degerlendirmeyazisi.html` | Değerlendirme yazısı. |
-| `blog/hayatakisyazisi.html` | Yaşam ve ilgi alanları üzerine yazı. |
-| `blog/teoriyazisi.html` | Web tasarımı ve öğrenme süreci üzerine yazı. |
+| `blog/hayatakisyazisi.html` | Hayatın gidişatı hakkında yazı. |
+| `blog/teoriyazisi.html` | Oyun teorileri hakkında yazı. |
 
 ## Kullanılan Teknolojiler
 
